@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger Paradise | Panel de Control</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="sidebar">
+        <div class="logo">
+            <h2>Burger Paradise</h2>
+        </div>
+        <ul>
+            <li><a href="#" class="active">🏠 Dashboard</a></li>
+            <li><a href="#">🍔 Menú Productos</a></li>
+            <li><a href="#">📋 Pedidos Pendientes</a></li>
+            <li><a href="#">📉 Reporte Ventas</a></li>
+            <li><a href="#">⚙️ Configuración</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <header class="top-bar">
+            <h1>Gestión de Ventas</h1>
+            <div class="user-info">Administrador: Thairuma</div>
+        </header>
+
+        <section class="stats-grid">
+            <div class="stat-card">
+                <h3>Ventas del día</h3>
+                <p class="value">$ 450,000</p>
+            </div>
+            <div class="stat-card">
+                <h3>Pedidos hoy</h3>
+                <p class="value">24</p>
+            </div>
+            <div class="stat-card alert">
+                <h3>Insumos Bajos</h3>
+                <p class="value">3 (Ver)</p>
+            </div>
+        </section>
+
+        <section class="order-section">
+            <div class="card">
+                <h2>Registrar Nuevo Pedido</h2>
+                <form>
+                    <div class="form-row">
+                        <input type="text" placeholder="Nombre del cliente" class="input-paradise">
+                        <select class="input-paradise">
+                            <option>Seleccionar Hamburguesa...</option>
+                            <option>Paradise Clásica</option>
+                            <option>Bacon Monster</option>
+                            <option>Veggie Paradise</option>
+                        </select>
+                    </div>
+                    <button type="button" class="btn-vender">GENERAR ORDEN</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
